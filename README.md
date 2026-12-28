@@ -20,6 +20,10 @@ Pelajar **PPLG di SMK Negeri 2 Banjarmasin** yang fokus belajar **Software Engin
 
 ---
 
-### 🏆 GitHub Trophies
+### 🐍 Contribution Snake
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=tamaaa25&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/github-contribution-grid-snake.svg">
+</picture>
