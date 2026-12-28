@@ -1,16 +1,25 @@
-## Hi there 👋
+# Halo, saya Agil Baratama 👋
 
-<!--
-**tamaaa25/tamaaa25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pelajar **PPLG di SMK Negeri 2 Banjarmasin** yang fokus belajar **Software Engineering**, web development, dan eksperimen proyek lokal pakai **Rust**. Suka bikin aplikasi dan game interaktif dengan tampilan bersih dan modern.
 
-Here are some ideas to get you started:
+[Portfolio](https://agilbaratama-portofolio.vercel.app) · [Email](mailto:goatamaaa@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Proyek Pilihan
+
+| Proyek | Deskripsi Singkat | Tech Stack |
+| :--- | :--- | :--- |
+| **[Larp Paper](https://github.com/tamaaa25/Larp-Paper)** | Word processor ringan & local-first untuk Windows dan Linux dengan kompatibilitas DOCX | `Rust` `egui` `OOXML` |
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+![My Skills](https://skillicons.dev/icons?i=html,css,js,python,rust,godot,vscode,git,github,linux)
+
+---
+
+### 📊 Aktivitas GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tamaaa25&show_icons=true&theme=tokyonight)
