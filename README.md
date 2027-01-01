@@ -1,29 +1,43 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&vCenter=true&width=520&lines=Halo%2C+saya+Agil+Baratama+%F0%9F%91%8B;PPLG+Student+%40+SMKN+2+Banjarmasin;Building+Larp+Paper+in+Rust+%F0%9F%A6%80)](https://agilbaratama-portofolio.vercel.app)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=200&section=header&text=Hello!%20I'm%20Agil%20Baratama&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Software%20%26%20Game%20Development%20Student&descSize=18&descColor=8b949e&descAlignY=65" width="100%" alt="Header Banner" />
+</p>
 
-Pelajar **PPLG di SMK Negeri 2 Banjarmasin** yang fokus belajar **Software Engineering**, web development, dan eksperimen proyek lokal pakai **Rust**. Suka bikin aplikasi dan game interaktif dengan tampilan bersih dan modern.
+## Tech Stack
 
-[Portfolio](https://agilbaratama-portofolio.vercel.app) · [Email](mailto:goatamaaa@gmail.com)
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,windows,html,css,js,py,rust,vscode,git,github,supabase,vercel" />
+  </a>
+</p>
 
----
+## About Me
 
-### 🚀 Proyek Pilihan
+I'm a **PPLG (Software & Game Development)** student at **SMK Negeri 2 Banjarmasin** who enjoys building desktop apps, games, and clean web interfaces.
 
-| Proyek | Deskripsi Singkat | Tech Stack |
-| :--- | :--- | :--- |
-| **[Larp Paper](https://github.com/tamaaa25/Larp-Paper)** | Word processor ringan & local-first untuk Windows dan Linux dengan kompatibilitas DOCX | `Rust` `egui` `OOXML` |
+Currently, I'm exploring **Rust** (building offline-first apps & native games), and **Web/UI-UX Design** while shipping personal and school projects.
 
----
+## GitHub Stats
 
-### 🛠️ Tech Stack & Tools
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tamaaa25&theme=transparent&hide_border=true&ring=0969DA&fire=0969DA&currStreakLabel=0969DA" alt="GitHub Streak" />
+</p>
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,python,rust,java,godot,vscode,git,github,linux)
+## Play With Me
 
----
+<!-- Animasi Pac-Man dari kontribusi GitHub -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/pacman-contribution-graph.svg">
+  </picture>
+</p>
 
-### 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/github-contribution-grid-snake.svg">
-</picture>
+<!-- Animasi Snake dari kontribusi GitHub -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/tamaaa25/tamaaa25/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
